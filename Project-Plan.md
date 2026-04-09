@@ -38,9 +38,10 @@ The long read genome assembly is polished using the Illumina short reads. Pilon 
 Genome masking is performed using the software RepeatMasker. This tool detects repeats and low-complexity regions in the DNA and masks them, which helpsimprove the accuracy of downstream gene prediction.
 
 ### Step 5: Evaluate the Genome Assembly
-The quality of the genome assembly will be evaluated using BUSCO, which tests the completeness of the assembly, and QUAST to evaluate how good the genome assembly is. 
+The quality of the genome assembly will be evaluated using BUSCO, which tests the completeness of the assembly, and QUAST, which evaluates overall assembly quality. 
 
 ### Step 6: Genome Annotation
+Annotation of the genome is performed in two steps. Firstly, BRAKER3 is used for structual annotation, which predicts protein coding genes. Secondly, EggNOGmapper is used to perform functional annotation, which predicts the function of the predicted protein coding genes.
 
 ### Step 7: Differential Expression Analysis
 
