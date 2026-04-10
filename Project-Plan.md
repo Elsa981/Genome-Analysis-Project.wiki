@@ -22,7 +22,7 @@ There are seven main analysis steps in the workflow for this project, each of wh
 The first step in the workflow is to preprocess the reads; this includes trimming and quality check. The FastQC software is used to check the quality of the Illumina short reads before and after trimming. Trimmomatic will be used to trim the Illumina short reads as well as remove adaptors.
 
 ### Step 2: Genome assembly
-The second step in the workflow is to assemble the genome using Nanopore long reads. The Nanopore reads will be assembled using either Flye, Canu or Hifiasm, which all are genome assembler compatible with Nanopore long reads.
+The second step in the workflow is to assemble the genome using Nanopore long reads. The Nanopore reads will be assembled using the Flye software.
 
 ### Step 3: Polish Genome Assembly
 The long read genome assembly is polished using the Illumina short reads. Pilon will be used to polish the genome assembly. To be able to run Pilon the Illumina reads must first be mapped to the long read assembly using BWA. 
@@ -34,29 +34,29 @@ Genome masking is performed using the software RepeatMasker. This tool detects r
 The quality of the genome assembly will be evaluated using BUSCO, which tests the completeness of the assembly, and QUAST, which evaluates overall assembly quality. 
 
 ### Step 6: Genome Annotation
-Annotation of the genome is performed in two steps. Firstly, BRAKER3 is used for structual annotation, which predicts protein coding genes. Secondly, EggNOGmapper is used to perform functional annotation, which predicts the function of the predicted protein coding genes.
+Annotation of the genome is performed in two steps. Firstly, BRAKER3 is used for structual annotation, which predicts protein coding genes. Before the structual annotation the RNA-seq data will be mapped agianst the assembled genome using HISAT2. Secondly, EggNOGmapper is used to perform functional annotation, which predicts the function of the predicted protein coding genes.
 
 ### Step 7: Differential Expression Analysis
-The last step in the workflow is differential expression analysis. To preform expression analysis the first step is to do RNA mapping using the STAR software. Then read counting is done using HTseq, which counts reads that map on genomic features. The software DESeq2 can then be used to preform differential expression analysis. 
+The last step in the workflow is differential expression analysis. To preform expression analysis the first step is to read counting using HTseq, which counts reads that map on genomic features. The software DESeq2 can then be used to preform differential expression analysis. 
 
 ## Time Frame
 _Table 1: The preliminary time frame for the project_
 |Date|Process|Software|Estimated Running Time|
 |------|------|------|--------|
 |6/4-10/4|Project Plan|-|-|
-|10/4|Quality Control|FastQC|10min|
-|10/4|Preprocessing Illumina|Trimmomatic|1h per file (1 core)|
-|10/4|Quality Control (post trim)|FastQC|10min|
-|15/4|Genome Assembly|Flye|48h|
-|21/4|Genome Polishing|BWA|1h (2 cores)|
-|21/4|Genome Polishing|Pilon|24h (2 cores)|
-|24/4|Assembly Evaluation|QUAST|15min (1 core)|
-|24/4|Assembly Evaluation|BUSCO|?|
-|24/4|Genome Masking|RepeatMasker|8h (2 cores)|
-|28/4|Annotation|BRAKER3|24h + 8h|
-|5/5|Annotation|EggNOGmapper|18h (1 core)|
-|8/5|Genome Masking|STAR or feature Counts|-|
-|11/5|Read counting|Htseq|?|
+|10/4|Quality Control|FastQC|~10min (2 cores)|
+|10/4|Preprocessing Illumina|Trimmomatic|~1h per file (1 core)|
+|10/4|Quality Control (post trim)|FastQC|~10min (2 cores)|
+|15/4|Genome Assembly|Flye|~48h (1core)|
+|21/4|Genome Polishing|BWA|~1h (2 cores)|
+|21/4|Genome Polishing|Pilon|~24h (2 cores)|
+|24/4|Assembly Evaluation|QUAST|~15min (1 core)|
+|24/4|Assembly Evaluation|BUSCO|~1h (1 core)|
+|24/4|Genome Masking|RepeatMasker|~8h (2 cores)|
+|28/4|Annotation|BRAKER3|~24h + 8h|
+|5/5|Annotation|EggNOGmapper|~18h (1 core)|
+|8/5|Genome Mapping|HISAT2|~4h|
+|11/5|Read counting|Htseq|~7h|
 |13/5|DE analysis|DEseq2 (in R)|A few minutes|
 |19/5|Extra time|-|-|
 |22/5|Complete wiki|-|-|
