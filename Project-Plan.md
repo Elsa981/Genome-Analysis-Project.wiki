@@ -19,7 +19,7 @@ The data used in the project, originating from the previously mentioned scientif
 There are seven main analysis steps in the workflow for this project, each of which is described below. 
 
 ### Step 1: Preprocessing
-The first step in the workflow is to preprocess the reads; this includes trimming and quality check. The FastQC software is used to check the quality of the Illumina short reads before and after trimming. Trimmomatic will be used to trim the Illumina short reads as well as remove adaptors. For the Nanopore long reads Porechop will be used to remove adaptors and then Nanofilt is used for filtering and trimming.
+The first step in the workflow is to preprocess the reads; this includes trimming and quality check. The FastQC software is used to check the quality of the Illumina short reads before and after trimming. Trimmomatic will be used to trim the Illumina short reads as well as remove adaptors.
 
 ### Step 2: Genome assembly
 The second step in the workflow is to assemble the genome using Nanopore long reads. The Nanopore reads will be assembled using either Flye, Canu or Hifiasm, which all are genome assembler compatible with Nanopore long reads.
@@ -47,8 +47,6 @@ _Table 1: The preliminary time frame for the project_
 |10/4|Quality Control|FastQC|10min|
 |10/4|Preprocessing Illumina|Trimmomatic|1h per file (1 core)|
 |10/4|Quality Control (post trim)|FastQC|10min|
-|10/4|Preprocess Nanopore??|||
-|10/4|Preprocess Nanopore??|||
 |15/4|Genome Assembly|Flye|48h|
 |21/4|Genome Polishing|BWA|1h (2 cores)|
 |21/4|Genome Polishing|Pilon|24h (2 cores)|
