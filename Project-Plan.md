@@ -15,13 +15,6 @@ The sample used in the scientific article consist of plant material from the mos
 
 The data used in the project, originating from the previously mentioned scientific article, consist of Nanopore long reads and Illumina short reads for chromosome 3, as well as Illumina RNA-seq data. 
 
-_Table 1: Summery of all data and sample types used in the project_
-| Data type | Sample type | tool |
-|----------|-----------|----------|
-| DNA-seq    | _N. japonicum_   | Nanopore   |
-| DNA-seq   | _N. japonicum_   | Illumina   |
-|RNA-seq | _N. japonicum_ |Illumina|
-
 ## Analysis and Softwares
 There are seven main analysis steps in the workflow for this project, each of which is described below. 
 
@@ -44,7 +37,39 @@ The quality of the genome assembly will be evaluated using BUSCO, which tests th
 Annotation of the genome is performed in two steps. Firstly, BRAKER3 is used for structual annotation, which predicts protein coding genes. Secondly, EggNOGmapper is used to perform functional annotation, which predicts the function of the predicted protein coding genes.
 
 ### Step 7: Differential Expression Analysis
+The last step in the workflow is differential expression analysis. To preform expression analysis the first step is to do RNA mapping using the STAR software. Then read counting is done using HTseq, which counts reads that map on genomic features. The software DESeq2 can then be used to preform differential expression analysis. 
 
 ## Time Frame
+_Table 1: The preliminary time frame for the project_
+|Date|Process|Software|Estimated Running Time|
+|------|------|------|--------|
+|6/4-10/4|Project Plan|-|-|
+|10/4|Quality Control|FastQC|10min|
+|10/4|Preprocessing Illumina|Trimmomatic|1h per file (1 core)|
+|10/4|Quality Control (post trim)|FastQC|10min|
+|10/4|Preprocess Nanopore??|||
+|10/4|Preprocess Nanopore??|||
+|15/4|Genome Assembly|Canu, Flye or Hifiasm|-|
+|21/4|Genome Polishing|BWA|1h (2 cores)|
+|21/4|Genome Polishing|Pilon|24h (2 cores)|
+|24/4|Assembly Evaluation|QUAST|15min (1 core)|
+|24/4|Assembly Evaluation|BUSCO|?|
+|24/4|Genome Masking|RepeatMasker|8h (2 cores)|
+|28/4|Annotation|BRAKER3|24h + 8h|
+|5/5|Annotation|EggNOGmapper|18h (1 core)|
+|8/5|Genome Masking|STAR or feature Counts|-|
+|11/5|Read counting|Htseq|?|
+|13/5|DE analysis|DEseq2 (in R)|A few minutes|
+|19/5|Extra time|-|-|
+|22/5|Complete wiki|-|-|
+|26/5|Project Presentation|-|-|
 
-## Data Managment Plan 
+## Data Managment Plan
+To keep all data, code and documents organized, findable and understandable to other people the following procedures will be followed. 
+
+Files are to be named descriptively, and file naming schemas are used to make is easy to find a file. There is a README file in every directory describing the content and purpose of the directory. The README files are written in markdown. There will be a separate folder only dedicated to the raw data.  
+
+My working directory will be structured into three folders called analysis, code and data. The analysis folder will have one subfolder for each analysis step. All scripts written during the project will be stored in the code folder. The data folder will contain all raw data as well as data produced from the analysis steps. 
+
+Github will be used as version control system for code. When working small and frequent commits to github will be made with meaningful commit messages 
+
