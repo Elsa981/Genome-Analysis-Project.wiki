@@ -49,7 +49,7 @@ _Table 1: The preliminary time frame for the project_
 |10/4|Quality Control (post trim)|FastQC|10min|
 |10/4|Preprocess Nanopore??|||
 |10/4|Preprocess Nanopore??|||
-|15/4|Genome Assembly|Canu, Flye or Hifiasm|-|
+|15/4|Genome Assembly|Flye|48h|
 |21/4|Genome Polishing|BWA|1h (2 cores)|
 |21/4|Genome Polishing|Pilon|24h (2 cores)|
 |24/4|Assembly Evaluation|QUAST|15min (1 core)|
