@@ -9,3 +9,5 @@ Run Trimmomatic.
 Run FastQC on the trimmed illumina reads. The results show that the per base sequence quality looks the same as before doing trimmomatic
 
 Run Flye on nanopore reads.
+
+Started writing the slurm for BWA + samtools and Pilon
