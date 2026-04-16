@@ -11,3 +11,8 @@ Run FastQC on the trimmed illumina reads. The results show that the per base seq
 Run Flye on nanopore reads.
 
 Started writing the slurm for BWA + samtools and Pilon
+
+## 16/4
+Flye is done. the txt file have 44 contigs. The assembly graph file (.gfa) was visualized in Bandage, you can see that it could somewhat assemble one whole chromosome. Hopefully, it will improve after Pilon.
+
+The slurm for BWA is done. But, since we are out of uppmax hours i cannot send it in.
