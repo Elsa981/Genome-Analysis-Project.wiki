@@ -15,6 +15,8 @@ The sample used in the scientific article consist of plant material from the mos
 
 The data used in the project, originating from the previously mentioned scientific article, consist of Nanopore long reads and Illumina short reads for chromosome 3, as well as Illumina RNA-seq data. 
 
+The Nanopora and Illumina data are also avaliable for the whole genome of _N. japonicum_ as well as Hi-C data.
+
 ## Analysis and Softwares
 There are seven main analysis steps in the workflow for this project, each of which is described below. 
 
@@ -69,5 +71,7 @@ Files are to be named descriptively, and file naming schemas are used to make is
 
 My working directory will be structured into three folders called analysis, code and data. The analysis folder will have one subfolder for each analysis step. All scripts written during the project will be stored in the code folder. The data folder will contain all raw data as well as data produced from the analysis steps. 
 
-Github will be used as version control system for code. When working small and frequent commits to github will be made with meaningful commit messages 
+Github will be used as version control system for code. When working small and frequent commits to github will be made with meaningful commit messages
+
+Our home directory in uppmax only allows for 64GB of storage. My aim is to store as little as possible in the shared space in uppmax. To achive this I will compress large files that I do not need and large intermediate files which are uneccesary will be deleted. If i run out of storage i will move files which I do not need in downstream analysis steps to the shared space.
 
