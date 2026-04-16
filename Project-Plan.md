@@ -15,7 +15,7 @@ The sample used in the scientific article consist of plant material from the mos
 
 The data used in the project, originating from the previously mentioned scientific article, consist of Nanopore long reads and Illumina short reads for chromosome 3, as well as Illumina RNA-seq data. 
 
-The Nanopora and Illumina data are also avaliable for the whole genome of _N. japonicum_ as well as Hi-C data.
+The Nanopora and Illumina data are also avaliable for the whole genome of _N. japonicum_ as well as Hi-C data for both chromosome 3 and the whole genome.
 
 ## Analysis and Softwares
 There are seven main analysis steps in the workflow for this project, each of which is described below. 
