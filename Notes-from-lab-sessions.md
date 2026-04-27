@@ -21,5 +21,5 @@ The slurm for BWA is done. But, since we are out of uppmax hours i cannot send i
 Sent in BWA and then pilon. BUSCO and QUAST were sent in after lab session when pilon was done.
 
 ## 24/4
-QUAST says there are still 43 contigs after pilon. The N50 differs by a little bit between flye and pilon, pilon have a litte large N50. The largest contig is a little larger after pilon compared to after flye.
+QUAST says there are still 43 contigs after pilon. The N50 differs by a little bit between flye and pilon, pilon have a litte large N50. The largest contig is a little larger after pilon compared to after flye. FastQC and trimmomatic was run on the RNA-seq data. The pwe base sequence quality looked good for all control sample but trimmomatic was run anyways.
 
