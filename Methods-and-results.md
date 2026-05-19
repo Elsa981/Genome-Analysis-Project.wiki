@@ -40,5 +40,28 @@ _Figure 5: Assembly graph of chromosome 3 visualised using Bandage._
 DNA mapping was performed using BWA where the trimmed Illumina short reads were aligned against the long read assembly. The output file was converted to a file in .bam format and then indexed using SAMtools. 
 
 # Poslihing the Assembly
+The long read assembly of chromosome 3 was polished using the aligned Illumina reads. The polishing was executed using the software Pilon. Pilon will find inconsistencies between the assembled chromosome and the aligned reads and then attempt to resolve the inconsistencies. This is necessary due to the noise in the long reads.  
+
+# Evaluation of Polished Assembly
+The polished assembly was evaluated using BUSCO and QUAST
+
+## BUSCO
+BUSCO evaluates the quality of an assembly by checking for presence of genes that are expected to exist as single copies in nearly all species of a given linage. The linage database used was embryophyta (land plants), which will contain all conserved single-copy genes expected to appear in land plants. This linage include mosses which is why it is an appropriate choice. 
+
+The BUSCO evaluation, see table 2, indicates that the assembly is missing most genes expected to be present in land plants, as there are 1455 missing genes. This is an expected result, as only chromosome 3 has been assembled, and not all genes of the moss will be located on a single chromosome. Therefore, the BUSCO evaluation does not provide a reliable measure of the quality of the assembly of the third chromosome alone. 
+
+_Table 2: Statistics from BUSCO_
+|Category|Percentage|Value|
+|---|---|---|
+|Complete BUSCOs|9.4%|152|
+|Complete and single-copy BUSCOs|9.0%|146|
+|Complete and duplicated BUSCOs|0.4%|6|
+|Fragmented BUSCOS|0.4%|7|
+|Missing BUSCOs|90.1%|1455|
+
+
+##QUAST
+
+
 
 
