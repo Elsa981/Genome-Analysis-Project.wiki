@@ -61,7 +61,7 @@ _Table 2: Statistics from BUSCO_
 
 
 ## QUAST
-QUAST evaluates an assembly by computing general assembly statistics. From the QUAST statistics, table 3, 
+QUAST evaluates an assembly by computing general assembly statistics. From the statistics, Table 3, 90% of the assembled chromosome is represented by the 10 largest contigs, with the shortest of these being approximately 37 kbp. This indicates that the assembly is largely composed of a small number of long contigs, which is a sign of good continuity. However, the remaining 33 contigs account for the final 10% of the assembly and are therefore relatively short, suggesting the presence of several small, fragmented regions. The GC content of the assembly is 41.9% which does not indicate any obvious bias. The number of N's per 100 kbp is 0, suggesting contains no ambiguous bases or gaps. 
 
 _Table 3: Statistics from QUAST._
 |Matric|Value|
@@ -75,6 +75,31 @@ _Table 3: Statistics from QUAST._
 |GC (%)|41.90|
 |# N's per 100 kbp|0.00|
 
+# Genome Masking
+The repeats in the genome assembly were masked the software RepeatModeler and RepeatMasker. Repeats were masked as they have a tendency to complicate downstream analysis steps.  
+
+Firstly, a database is created for repeat modeler based on the assembly. RepeatModeler scans the assembly to discover repeats using the database. This infromation is the used by RepeatMasker to mask the repeats. The assembly was masked using softmasking to not loss any data.  
+
+In the end 20.79% of the assembly was identified to contain repeats and was therefore masked. RepeatMasker found two different classes of repeats in the assembly, see Table 2, LTR elements and DNA transposons. The largest portion of the repeats found (~12%) weren't able to be classified. 
+
+_Table 4: Statistics from RepeatMasker._
+|Repeat type|Percentage|
+|---|---|
+|LTR elements|7.61%|
+|DNA transposons|0.83%|
+|Unclassified|12.35%|
+
+# Pre-process RNA Data
+
+# RNA Mapping
+
+# Structual Annotation
+
+# Functional Annotation
+
+# Read Counting
+
+# Differential Expression Analysis
 
 
 
