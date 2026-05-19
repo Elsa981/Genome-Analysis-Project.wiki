@@ -42,7 +42,7 @@ DNA mapping was performed using BWA where the trimmed Illumina short reads were 
 # Poslihing the Assembly
 The long read assembly of chromosome 3 was polished using the aligned Illumina reads. The polishing was executed using the software Pilon. Pilon will find inconsistencies between the assembled chromosome and the aligned reads and then attempt to resolve the inconsistencies. This is necessary due to the noise in the long reads.  
 
-# Evaluation of Polished Assembly
+# Evaluation of the Polished Assembly
 The polished assembly was evaluated using BUSCO and QUAST
 
 ## BUSCO
@@ -60,7 +60,21 @@ _Table 2: Statistics from BUSCO_
 |Missing BUSCOs|90.1%|1455|
 
 
-##QUAST
+## QUAST
+QUAST evaluates an assembly by computing general assembly statistics. From the QUAST statistics, table 3, 
+
+_Table 3: Statistics from QUAST._
+|Matric|Value|
+|---|---|
+|# Contigs|43|
+|Total Length|16 906 993|
+|N50|2 078 041|
+|N90|374 831|
+|L50|3|
+|L90|10|
+|GC (%)|41.90|
+|# N's per 100 kbp|0.00|
+
 
 
 
