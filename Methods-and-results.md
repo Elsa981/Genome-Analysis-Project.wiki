@@ -13,12 +13,12 @@ _Figure 2: Per base sequence quality of the backwards reads before Trimmomatic_
 
 Trimmomatic will remove adaptors from Illumina reads as well as remove reads of low quality. The per base sequence quality of the Illumina reads after Trimmomatic, seen in Figure 3 and 4, were very similar to before trimming. 
 
-<img width="800" height="600" alt="per_base_quality" src="https://github.com/user-attachments/assets/1b850ac1-13bd-4ae6-b806-7e8207629513" />
+<img width="600" height="400" alt="per_base_quality" src="https://github.com/user-attachments/assets/1b850ac1-13bd-4ae6-b806-7e8207629513" />
  
 _Figure 3: Per base sequence quality of the forward Illumina reads after Trimmomatic._
 
 
-<img width="800" height="600" alt="per_base_quality" src="https://github.com/user-attachments/assets/94799f53-8206-4426-8bc2-acaa1f10e763" />
+<img width="600" height="400" alt="per_base_quality" src="https://github.com/user-attachments/assets/94799f53-8206-4426-8bc2-acaa1f10e763" />
 
 _Figure 4: Per base sequence quality of the backward Illumina reads after Trimmomatic._
 
@@ -37,5 +37,8 @@ _Table 1: Statistics from long read genome assembly of chromosome 3_
 _Figure 5: Assembly graph of chromosome 3 visualised using Bandage._
 
 # DNA Mapping
+DNA mapping was performed using BWA where the trimmed Illumina short reads were aligned against the long read assembly. The output file was converted to a file in .bam format and then indexed using SAMtools. 
 
 # Poslihing the Assembly
+
+
