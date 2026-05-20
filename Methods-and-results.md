@@ -127,12 +127,26 @@ BRAKER3 predicted that chromosome 3 to contains 1995 genes, out of which 158 hav
 
 The length of the predicted proteins are between 45 and 3714 amino acids long, and according to figure 6 most proteins are between 0 and 500 amino acids long. 
 
-<img width="341" height="241" alt="BRAKER_protein_length_dist_good" src="https://github.com/user-attachments/assets/1e480f73-2ff9-4a63-91c8-80dbad6ab978" />
+<img width="641" height="441" alt="BRAKER_protein_length_dist_good" src="https://github.com/user-attachments/assets/1e480f73-2ff9-4a63-91c8-80dbad6ab978" />
+
 _Figure 6: Length distribution of the proteins predicted using BRAKER3_
 
 # Functional Annotation
 
+
+
 # Read Counting
+
+_Table 6: Statistics from featureCount_
+
+| Category                | Sample1 | Sample2 | Sample3 | Sample4 | Sample5 | Sample6 |
+|------------------------|--------:|--------:|--------:|--------:|--------:|--------:|
+| Assigned               | 1585470 | 1382336 | 1448763 | 1447890 | 1452462 | 1594390 |
+| Unassigned_Unmapped    |18996145 |19488185 |20280721 |19691479 |19130958 |19552217 |
+| Unassigned_MultiMapping|  457604 |  379585 |  406263 |  478244 |  405147 |  384499 |
+| Unassigned_NoFeatures  |  362367 |  417884 |  394717 |  377074 |  314770 |  406099 |
+| Unassigned_Ambiguity   |   13256 |   15583 |   16412 |   11446 |    9145 |   12391 |
+``
 
 # Differential Expression Analysis
 
