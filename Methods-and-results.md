@@ -91,6 +91,23 @@ _Table 4: Statistics from RepeatMasker._
 
 # Pre-process RNA Data
 
+|Sample|Per-base Quality Plot Pre Trimming|Per-base Quality Plot Post Trimming
+|---|---|---|
+|Control 1 forward|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/dc6c0ee8-e90c-427e-9f4b-327e1fe2d312" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/44b90379-a085-4434-8563-92064b91a363" />|
+|Control 1 reverse|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/de538293-5a85-4fb2-8ab2-8bb24dae1267" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/efabd614-09ee-48c6-9e99-82b683c46ef9" />|
+|Control 2 forward|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/46bc4bcd-a0bf-4276-bef5-5019708164f4" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/1359f92a-0439-4ad6-b317-7ffd1acf9f11" />|
+|Control 2 reverse|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/1d9cb34a-2f6e-4dca-a8dc-5103ef5a08a7" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/8eb89158-8d43-4c2f-9f6a-cf5d56a20e6a" />|
+|Control 3 forward|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/fec88486-1756-4bde-b2c7-f24dfd9fef7e" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/ae906968-d5d6-447b-84ba-b86b83b61730" />|
+|Control 3 reverse|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/27d780bd-f5c3-454f-96ae-04352b6ce07e" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/0aa44090-99c7-4d97-8386-76a9f2500dcc" />|
+|Heat treated 1 forward|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/e2e7413c-70ad-40ac-b5d2-84f887f81959" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/5f9f6367-f7dc-4fa8-b9dd-873054e9c842" />|
+|Heat treated 1 reverse|||
+|Heat treated 2 forward|||
+|Heat treated 2 reverse|||
+|Heat treated 3 forward|||
+|Heat treated 3 reverse|||
+
+
+
 # RNA Mapping
 
 # Structual Annotation
