@@ -121,6 +121,7 @@ The trimmed RNA reads aligned against the polished assembly of chromosome 3, usi
 
 # Structual Annotation
 
+
 # Functional Annotation
 
 # Read Counting
