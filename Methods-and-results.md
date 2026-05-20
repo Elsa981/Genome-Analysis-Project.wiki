@@ -61,7 +61,7 @@ _Table 2: Statistics from BUSCO_
 
 
 ## QUAST
-QUAST evaluates an assembly by computing general assembly statistics. From the statistics, Table 3, 90% of the assembled chromosome is represented by the 10 largest contigs, with the shortest of these being approximately 37 kbp. This indicates that the assembly is largely composed of a small number of long contigs, which is a sign of good continuity. However, the remaining 33 contigs account for the final 10% of the assembly and are therefore relatively short, suggesting the presence of several small, fragmented regions. The GC content of the assembly is 41.9% which does not indicate any obvious bias. The number of N's per 100 kbp is 0, suggesting contains no ambiguous bases or gaps. 
+QUAST evaluates an assembly by computing general assembly statistics. From the statistics, Table 3, 90% of the assembled chromosome is represented by the 10 largest contigs, with the shortest of these being approximately 370 kbp. This indicates that the assembly is largely composed of a small number of long contigs, which is a sign of good continuity. However, the remaining 33 contigs account for the final 10% of the assembly and are therefore relatively short, suggesting the presence of several small, fragmented regions. The GC content of the assembly is 41.9% which does not indicate any obvious bias. The number of N's per 100 kbp is 0, suggesting contains no ambiguous bases or gaps. 
 
 _Table 3: Statistics from QUAST._
 |Matric|Value|
@@ -120,7 +120,15 @@ _Table 5: Per-base Quality of RNA Illumina reads before and after trimming._
 The trimmed RNA reads aligned against the polished assembly of chromosome 3, using the software HISAT2. The output file was converted to a file in .bam format and then indexed using SAMtools. 
 
 # Structual Annotation
+Structural Annotation was performed to predict gene locations and their corresponding amino acid sequence. The software used was BRAKER3.  
+BRAKER3 used the masked genome together with the mapped RNA-seq reads. Before running BRAKER3, all contigs shorter than 5000bp were filtered out of the masked assembly. 
+ 
+BRAKER3 predicted that chromosome 3 to contains 1995 genes, out of which 158 have two transcripts, 9 have three transcripts and one has four transcripts.  
 
+The length of the predicted proteins are between 45 and 3714 amino acids long, and according to figure 6 most proteins are between 0 and 500 amino acids long. 
+
+<img width="341" height="241" alt="BRAKER_protein_length_dist_good" src="https://github.com/user-attachments/assets/1e480f73-2ff9-4a63-91c8-80dbad6ab978" />
+_Figure 6: Length distribution of the proteins predicted using BRAKER3_
 
 # Functional Annotation
 
