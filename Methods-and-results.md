@@ -90,7 +90,16 @@ _Table 4: Statistics from RepeatMasker._
 |Unclassified|12.35%|
 
 # Pre-process RNA Data
+During the last analysis steps of this project, RNA sequencing data (Illumina reads) were used. The RNA samples were obtained from two different conditions. Firstly a control condition, representing normal growth condition, and a heat-treated condition, representing exposure to heat stress. For each condition, three biological replicates were included, resulting in a total of six samples. 
 
+Each sample was sequenced using paired-end sequencing, generating two read files per replicate, one forward and one reverse. In total, this resulted in 12 read files across all samples. 
+
+Before the RNA Illumina reads were used in any analysis they were trimmed, using Trimmomatic, and quality checked before and after the trimming, using FastQC. According to the per-base quality plot from FastQC, see Table 5, the reads in all samples are of high quality before trimming. The quality scores slightly decrease towards the of the reads, which is expected from Illumina reads. 
+
+When comparing the quality of the reads before and after trimming, the quality score at the end of the reads increased for all samples. 
+
+
+_Table 5: Per-base Quality of RNA Illumina reads before and after trimming._
 |Sample|Per-base Quality Plot Pre Trimming|Per-base Quality Plot Post Trimming
 |---|---|---|
 |Control 1 forward|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/dc6c0ee8-e90c-427e-9f4b-327e1fe2d312" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/44b90379-a085-4434-8563-92064b91a363" />|
@@ -100,15 +109,15 @@ _Table 4: Statistics from RepeatMasker._
 |Control 3 forward|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/fec88486-1756-4bde-b2c7-f24dfd9fef7e" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/ae906968-d5d6-447b-84ba-b86b83b61730" />|
 |Control 3 reverse|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/27d780bd-f5c3-454f-96ae-04352b6ce07e" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/0aa44090-99c7-4d97-8386-76a9f2500dcc" />|
 |Heat treated 1 forward|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/e2e7413c-70ad-40ac-b5d2-84f887f81959" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/5f9f6367-f7dc-4fa8-b9dd-873054e9c842" />|
-|Heat treated 1 reverse|||
-|Heat treated 2 forward|||
-|Heat treated 2 reverse|||
-|Heat treated 3 forward|||
-|Heat treated 3 reverse|||
-
+|Heat treated 1 reverse|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/bf5c27f8-c4f5-4a9b-a5da-47e28fe67003" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/671b3734-1031-47bf-b399-b5c555ecba21" />|
+|Heat treated 2 forward|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/e9b857dc-45c7-4712-b680-28d486f00601" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/17a13907-6fe8-4c17-8951-8aa3e513e892" />|
+|Heat treated 2 reverse|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/401271b7-1ce0-47a7-b634-88bbd8443728" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/159a50d2-c087-4429-86f9-b60608255b9d" />|
+|Heat treated 3 forward|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/9cac2bd7-271c-4862-847a-d1715db3ecc7" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/02c17203-06da-465c-b1fc-de726ad272cc" />|
+|Heat treated 3 reverse|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/b00f4ba1-aa09-4fe3-999f-74d10d81e356" />|<img width="400" height="250" alt="per_base_quality" src="https://github.com/user-attachments/assets/4caaff88-19f1-42e0-9fde-0c936d557d78" />|
 
 
 # RNA Mapping
+The trimmed RNA reads aligned against the polished assembly of chromosome 3, using the software HISAT2. The output file was converted to a file in .bam format and then indexed using SAMtools. 
 
 # Structual Annotation
 
