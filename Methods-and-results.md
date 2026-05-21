@@ -160,12 +160,11 @@ The read count data was used to perform differential expression analysis. The R 
 The PCA plot, Figure 9, show that all three heat-treated samples have similar gene expression profiles. Two out of three control samples also show similar expression patterns, while the third control sample appear to differ from the others.  
 
 
-<img width="341" height="242" alt="Vulcanoplot_names_DESeq2" src="https://github.com/user-attachments/assets/8a0de0cf-bbd1-4561-ad9f-1b2074e7af99" />
+<img width="541" height="342" alt="Vulcanoplot_names_DESeq2" src="https://github.com/user-attachments/assets/8a0de0cf-bbd1-4561-ad9f-1b2074e7af99" />
 
-_ Figure 8: Vulcano plot showing differentially expressed genes between control and heat-treated samples. Upregulated genes (red) have an adjusted p-value < 0.05 and log2 fold change > 1. Downregulated genes (blue) have an adjusted p-value < 0.05 and log2 fold change < -1. The 15 most differentially expressed genes are labeled based on their functional annotation. _
+_Figure 8: Vulcano plot showing differentially expressed genes between control and heat-treated samples. Upregulated genes (red) have an adjusted p-value < 0.05 and log2 fold change > 1. Downregulated genes (blue) have an adjusted p-value < 0.05 and log2 fold change < -1. The 15 most differentially expressed genes are labeled based on their functional annotation._
 
-_ Table 7:  Summary of the labelled differentially expressed proteins.
- _
+_Table 7:  Summary of the labelled differentially expressed proteins._
 | Label        | Query     | Description                                                                 | Regulation    |
 |--------------|----------|-----------------------------------------------------------------------------|--------------|
 | A1-fam       | g1156.t1 | Belongs to the peptidase A1 family                                         | Downregulated |
@@ -184,4 +183,4 @@ _ Table 7:  Summary of the labelled differentially expressed proteins.
 
 <img width="490" height="318" alt="PCA_plot" src="https://github.com/user-attachments/assets/942ec073-862f-45ff-b9bf-e9c61f118dc0" />
 
-_ Figure 9: PCA plot over the control and heat-treated samples. _
+_Figure 9: PCA plot over the control and heat-treated samples._
