@@ -155,7 +155,33 @@ _Table 6: Statistics from featureCount_
 | Unassigned_Ambiguity   |   13256 |   15583 |   16412 |   11446 |    9145 |   12391 |
 
 # Differential Expression Analysis
-The read count data was used to performe differential expression analysis. The R package DESeq2
+The read count data was used to perform differential expression analysis. The R package DESeq2 was used to perform the analysis. The output of DESeq2 was used to make a volcano plot over differently expressed proteins between the control and heat treated samples, see Figure 8. The 13 of the 15 most differentially expressed proteins were given a label based on their annotated function from eggNOG, see table 7. The last two proteins were not annotated in eggNOG and were therefore assigned their gene id. Among the upregulated proteins in the volcano plot there are two annotated as heat shock protein (HSP70-fam and HSP60-fam). 
+
+The PCA plot, Figure 9, show that all three heat-treated samples have similar gene expression profiles. Two out of three control samples also show similar expression patterns, while the third control sample appear to differ from the others.  
 
 
+<img width="341" height="242" alt="Vulcanoplot_names_DESeq2" src="https://github.com/user-attachments/assets/8a0de0cf-bbd1-4561-ad9f-1b2074e7af99" />
 
+_ Figure 8: Vulcano plot showing differentially expressed genes between control and heat-treated samples. Upregulated genes (red) have an adjusted p-value < 0.05 and log2 fold change > 1. Downregulated genes (blue) have an adjusted p-value < 0.05 and log2 fold change < -1. The 15 most differentially expressed genes are labeled based on their functional annotation. _
+
+_ Table 7:  Summary of the labelled differentially expressed proteins.
+ _
+| Label        | Query     | Description                                                                 | Regulation    |
+|--------------|----------|-----------------------------------------------------------------------------|--------------|
+| A1-fam       | g1156.t1 | Belongs to the peptidase A1 family                                         | Downregulated |
+| NAT-prot     | g661.t1  | nucleobase-ascorbate transporter                                            | Downregulated |
+| NAM-prot     | g1090.t1 | No apical meristem (NAM) protein                                            | Downregulated |
+| CaM-binding-prot | g50.t1   | Calmodulin-binding protein                                                 | Downregulated |
+| ABCG-fam     | g1229.t1 | Belongs to the ABC transporter superfamily. ABCG family. PDR subfamily     | Downregulated |
+| HRGP-fam     | g1384.t1 | Hydroxyproline-rich glycoprotein family protein                            | Upregulated   |
+| YGGT-fam     | g1306.t1 | YGGT family                                                                | Upregulated   |
+| YGGT-fam     | g1305.t1 | YGGT family                                                                | Upregulated   |
+| CDC48        | g160.t1  | Cell division cycle protein 48 homolog                                     | Upregulated   |
+| Vasohibin    | g67.t1   | Vasohibin                                                                  | Upregulated   |
+| HSP70-fam    | g752.t1  | Belongs to the heat shock protein 70 family                                | Upregulated   |
+| PK-fam       | g1070.t1 | Belongs to the pyruvate kinase family                                      | Upregulated   |
+| HSP60-fam    | g401.t1  | Belongs to the chaperonin (HSP60) family                                   | Upregulated   |
+
+<img width="490" height="318" alt="PCA_plot" src="https://github.com/user-attachments/assets/942ec073-862f-45ff-b9bf-e9c61f118dc0" />
+
+_ Figure 9: PCA plot over the control and heat-treated samples. _
