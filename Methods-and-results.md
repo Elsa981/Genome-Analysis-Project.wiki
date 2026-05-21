@@ -1,3 +1,5 @@
+This page provides an overview of the results obtained from each method used in this project, along with their corresponding interpretations.
+
 # Preprocessing of DNA short reads
 The Illumina short reads were trimmed using Trimmomatic and the quality of the reads were checked before and after the trimming. The Illumina reads were paired-end reads which will improve mapping accuracy and downstream analysis.
 
