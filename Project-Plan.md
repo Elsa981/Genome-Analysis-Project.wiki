@@ -67,9 +67,9 @@ _Table 1: The preliminary time frame for the project_
 ## Data Managment Plan
 To keep all data, code and documents organized, findable and understandable to other people the following procedures will be followed. 
 
-Files are to be named descriptively, and file naming schemas are used to make is easy to find a file. There is a README file in every directory describing the content and purpose of the directory. The README files are written in markdown. There will be a separate folder only dedicated to the raw data.  
+Files are to be named descriptively, and file naming schemas are used to make is easy to find a file.
 
-My working directory will be structured into three folders called analysis, code and data. The analysis folder will have one subfolder for each analysis step. All scripts written during the project will be stored in the code folder. The data folder will contain all raw data as well as data produced from the analysis steps. 
+My working directory will be structured into two folders called code and data. All scripts written during the project will be stored in the code folder. The data folder will have one subfolder for each analysis step where the outputs from each analysis step will be stored. 
 
 Github will be used as version control system for code. When working small and frequent commits to github will be made with meaningful commit messages
 
