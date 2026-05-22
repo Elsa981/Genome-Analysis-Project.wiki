@@ -136,7 +136,7 @@ _Figure 6: Length distribution of the proteins predicted using BRAKER3_
 # Functional Annotation
 Using the predicted protein sequences from BRAKER3, functional annotation was performed with eggNOG-mapper. EggNOG-mapper managed to assign function to 1422 genes out of the 1995 predicted protein sequences. The software uses multiple annotation strategies, including COG functional categories, GO terms, KEGG pathways and functional description, to assign functions to the predicted protein sequences. In Figure 7, the ten most common COG categories and the number of proteins assigned to each category are shown. These categories represent a standard method for categorizing proteins based on their function. The category with the highest number of assigned proteins is unknown function, indicating that the function of these protein have not yet been characterized. 
 
-<img width="490" height="283" alt="COG_categories_plot_top10" src="https://github.com/user-attachments/assets/455339cc-c545-4bdc-95d4-282c7d98bd46" />
+<img width="544" height="318" alt="COG_top_ten_plot_final2" src="https://github.com/user-attachments/assets/4d29900e-d3a3-43e0-a005-6f2e78a0d048" />
 
 _Figure 7: The 10 most common COG categories and the number of proteins assigned to each category._
 
